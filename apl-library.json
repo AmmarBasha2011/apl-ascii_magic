@@ -1,0 +1,20 @@
+{
+  "name": "ascii_magic",
+  "package": "ascii_magic",
+  "version": "1.0.0",
+  "title": "مكتبة ascii_magic — مكتبة ascii_magic للغة APL للغة APL",
+  "description": "مكتبة ascii_magic للغة APL. كلمات عربية للغة APL تلف حزمة ascii_magic.",
+  "entry": "ascii_magic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ascii_magic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ascii_magic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ascii_magic"
+}
