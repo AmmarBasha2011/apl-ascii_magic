@@ -3,7 +3,7 @@
  "package": "ascii_magic",
  "version": "1.0.0",
  "title": "مكتبة ascii_magic للغة APL",
- "description": "مكتبة ascii_magic للغة APL. كلمات عربية للغة APL تلف حزمة ascii_magic.",
+ "description": "تحويل الصور إلى فن ASCII بأسماء عربية: توليد النص وقائمة الحروف.",
  "entry": "ascii_magic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
